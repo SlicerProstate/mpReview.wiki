@@ -19,6 +19,8 @@ Once you installed the extension and restarted Slicer, you can find the mpReview
 
 ## Install preprocessing prerequisites
 
+Download the binaries for [dcm2niix](https://github.com/rordenlab/dcm2niix) for your platform, and make sure the `dcm2niix` is in your `$PATH`.
+
 Install [dicomsort]( https://github.com/pieper/dicomsort) - this is a python package that allows sorting DICOM files into folder structure based on the values of attributes. You will also need [pydicom](https://github.com/pydicom/pydicom).
 
 Install additional python libraries used by mpReview and the preprocessing script. Since preprocessing is run using Slicer python, you will need to do it in the Slicer python interactor, which you can open by clicking the button shown below.
@@ -30,4 +32,14 @@ To install additional packages, use the following command in the python interact
 >>> slicer.util.pip_install('nibabel')
 >>> slicer.util.pip_install('tqdm')
 >>> slicer.util.pip_install('argparse')
+```
+
+# Usage
+
+## Preprocessing
+
+Step 1: Sort your DICOM files into folders using `dicomsort` with the following arguments. `INPUT_DICOM_DIR` should point to the folder with the DICOM data you want to annotate, and `OUTPUT_DIR` is the location of the output directory that will be used by mpReview.
+
+```bash
+$ dicomsort.py -k <INPUT_DICOM_DIR> <OUTPUT_DIR>/%PatientID_%StudyDate/RESOURCES/%SeriesNumber/DICOM/%SOPInstanceUID.dcm
 ```
