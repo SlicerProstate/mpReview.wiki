@@ -70,7 +70,9 @@ Before using the module, you will need to select the directory with the data, by
 
 <img src="https://user-images.githubusercontent.com/313942/123297273-6e6a6d80-d4e5-11eb-9f9b-bb0201949a79.png" alt="drawing" width="400"/>
 
-If preprocessing completed correctly, you should be able to see the list of studies contained in that folder. Select the study you want to contour in the list of studies Once a study is selected, you should see the list of all DICOM series in the study (red arrow below). You need to check only those series that are needed for you to do the contouring.
+If preprocessing completed correctly, you should be able to see the list of studies contained in that folder. Note: studies will be named as <PatientID>_<StudyDate>.
+
+Select the study you want to contour in the list of studies Once a study is selected, you should see the list of all DICOM series in the study (red arrow below). You need to check only those series that are needed for you to do the contouring.
 
 <img src="https://user-images.githubusercontent.com/313942/123298408-77a80a00-d4e6-11eb-828a-6cd71d9013b0.png" alt="drawing" width="400"/>
 
