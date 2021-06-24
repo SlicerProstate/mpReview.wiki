@@ -15,6 +15,11 @@ This extension is known to work with revision 28560 of Slicer on macOS. Here are
 Once Slicer is installed, open the Extension Manager (see below), search for mpReview, and install the extension. When prompted, agree to installation of all dependencies! Note that once installation of the extension is completed, you will need to restart Slicer. 
 
 <img src="https://user-images.githubusercontent.com/313942/123288458-981f9680-d4dd-11eb-9222-8d4d6ed19208.png" alt="drawing" width="400"/>
+<br />
+
+<img src="https://github.com/DoraSzasz/public_images/blob/main/extension_mpReview.png" alt="mpReview extension" width="400"/>
+
+![Install the SlicerDevelopmentToolbox dependency](https://github.com/DoraSzasz/public_images/blob/main/dependency_mpReview.png)
 
 Once you installed the extension and restarted Slicer, you can find the mpReview extension by clicking on the magnifying glass and typing the name of the extension, as shown below.
 
