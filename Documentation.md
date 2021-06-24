@@ -5,9 +5,9 @@ You will need to install 3D Slicer and mpReview extension to annotate data, and 
 ## Install Slicer and extension
 
 This extension is known to work with revision 28560 of Slicer on macOS. Here are direct download links of that revision for each OS:
-* macOS: http://download.slicer.org/download?os=macosx&stability=any&revision=28560
-* Linux: http://download.slicer.org/download?os=linux&stability=any&revision=28560
-* Windows: http://download.slicer.org/download?os=windows&stability=any&revision=28560
+* macOS: [http://download.slicer.org/download?os=macosx&stability=any&revision=28560](http://download.slicer.org/download?os=macosx&stability=any&revision=28560)
+* Linux: [http://download.slicer.org/download?os=linux&stability=any&revision=28560](http://download.slicer.org/download?os=linux&stability=any&revision=28560)
+* Windows: [http://download.slicer.org/download?os=win&stability=any&revision=28560](http://download.slicer.org/download?os=win&stability=any&revision=28560)
 
 Once Slicer is installed, open the Extension Manager (see below), search for mpReview, and install the extension. When prompted, agree to installation of all dependencies! Note that once installation of the extension is completed, you will need to restart Slicer. 
 
