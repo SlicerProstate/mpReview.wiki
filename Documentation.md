@@ -89,3 +89,13 @@ Use the tools pointed by red arrows to contour/erase the area. You can also use 
 <img src="https://user-images.githubusercontent.com/313942/123298834-e71df980-d4e6-11eb-91a9-bb1440a0f488.png" alt="drawing" width="400"/>
 
 When done with contouring, go to the Completion tab, and click “Save”. After clicking Save you should get a confirmation of save completed. After that you can go back to the study selection to pick another study. You can ignore other warnings about saving data if you did save. 
+
+# Sample data
+
+Sample dataset consisting of the unprocessed DICOM files, and files after applying preprocessing steps are can be downloaded here: https://github.com/SlicerProstate/mpReview/releases/tag/sample-data. 
+
+# Troubleshooting
+
+If the module is not responding, if you have progress dialog that does not change, please [submit the issue](https://github.com/SlicerProstate/mpReview/issues/new/choose). Include the errors printed out in red that you see in the python interactor (as displayed below), and also in the Slicer error log (menu "Help > Report a bug").
+
+<img src="https://user-images.githubusercontent.com/313942/123292527-1f223e00-d4e1-11eb-9a65-e284fdea2481.png" alt="drawing" width="400"/>
