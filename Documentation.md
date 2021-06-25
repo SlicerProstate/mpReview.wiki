@@ -1,5 +1,7 @@
-[Prerequisites](#prerequisites)
-[Troubleshooting](#troubleshooting)
+* [Prerequisites](#prerequisites)
+* [Usage](#usage)
+* [Sample data](#sample-data)
+* [Troubleshooting](#troubleshooting)
 
 # Prerequisites
 
