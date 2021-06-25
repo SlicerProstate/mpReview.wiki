@@ -1,3 +1,5 @@
+# TOC
+
 * [Prerequisites](#prerequisites)
 * [Usage](#usage)
 * [Sample data](#sample-data)
