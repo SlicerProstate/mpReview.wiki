@@ -1,3 +1,6 @@
+[Prerequisites](#prerequisites)
+[Troubleshooting](#troubleshooting)
+
 # Prerequisites
 
 You will need to install 3D Slicer and mpReview extension to annotate data, and to visualize the datasets already annotated. If you have a new dataset you want to annotate, you will first need to preprocess it. For that step you will need to complete the prerequisites related to preprocessing. 
