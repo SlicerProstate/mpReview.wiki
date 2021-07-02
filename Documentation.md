@@ -101,6 +101,8 @@ When done with contouring, go to the Completion tab, and click “Save”. After
 
 Sample dataset consisting of the unprocessed DICOM files, and files after applying preprocessing steps are can be downloaded here: https://github.com/SlicerProstate/mpReview/releases/tag/sample-data. 
 
+Sample dataset from U.Chicago is here: https://drive.google.com/drive/folders/1EXn7zOGBT4wtm1ztnSu60AoOzuwM0tO8
+
 # Troubleshooting
 
 If the module is not responding, if you have progress dialog that does not change, please [submit the issue](https://github.com/SlicerProstate/mpReview/issues/new/choose). Include the errors printed out in red that you see in the python interactor (as displayed below), and also in the Slicer error log (menu "Help > Report a bug").
